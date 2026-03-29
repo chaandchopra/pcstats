@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=PC Stats
+Comment=i3status-style system monitor for COSMIC panel
+Exec=pcstats
+Type=Application
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicAppletSize=500
